@@ -1,0 +1,8 @@
+# Ignore the dataset
+flight.csv
+*.csv
+# --- Visualizations---
+# Ignore locally generated images/plots
+*.png
+*.jpg
+*.pdf
